@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F4F6F5;
+  --bg-alt: #EDF2EF;
+  --card: #E8EEEA;
+  --ink: #111C18;
+  --muted: #5E6E68;
+  --line: #D7E2DC;
+  --accent: #0F766E;
+  --accent-2: #10B981;
+  --white: #FBFCFB;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background: #BFE7D9;
+  color: #0C1A16;
+}
